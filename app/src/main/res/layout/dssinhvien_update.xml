@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thêm sinh viên"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:background="#FCE4EC"
+        android:padding="16dp" />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="1">
+
+        <TableRow
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:text="Lớp học:"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp" />
+            <Spinner
+
+                android:id="@+id/spinnerClass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:spinnerMode="dropdown" />
+        </TableRow>
+
+        <TableRow
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:text="Mã sinh viên:"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp" />
+            <EditText
+                android:minHeight="48dp"
+                android:id="@+id/etMaSV"
+                android:layout_height="wrap_content"
+                android:hint="Nhập mã sinh viên"
+                android:inputType="text"
+                android:textSize="18sp"
+                android:textColor="@android:color/black" />
+        </TableRow>
+
+        <TableRow
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:text="Tên sinh viên:"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp" />
+            <EditText
+                android:minHeight="48dp"
+                android:id="@+id/etTenSV"
+                android:layout_height="wrap_content"
+                android:hint="Nhập tên sinh viên"
+                android:inputType="textPersonName"
+                android:textSize="18sp"
+                android:textColor="@android:color/black" />
+        </TableRow>
+
+        <TableRow
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:text="Giới tính:"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp" />
+            <RadioGroup
+                android:id="@+id/rgGioiTinh"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:minHeight="48dp"
+                    android:id="@+id/rbNam"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Nam"
+                    android:textSize="18sp"
+                    android:textColor="@android:color/black" />
+                <RadioButton
+                    android:minHeight="48dp"
+                    android:id="@+id/rbNu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Nữ"
+                    android:textSize="18sp"
+                    android:textColor="@android:color/black" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:text="Ngày sinh:"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp" />
+            <TextView
+                android:id="@+id/tvNgaySinhPicker" android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Chọn ngày sinh"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:background="?android:attr/editTextBackground" android:padding="12dp" android:clickable="true"
+                android:focusable="true"
+                android:minHeight="48dp"/>
+        </TableRow>
+
+        <TableRow
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:text="Địa chỉ:"
+                android:textSize="18sp"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp" />
+            <EditText
+                android:minHeight="48dp"
+                android:id="@+id/etDiaChi"
+                android:layout_height="wrap_content"
+                android:hint="Nhập địa chỉ"
+                android:inputType="textPostalAddress"
+                android:textSize="18sp"
+                android:textColor="@android:color/black" />
+        </TableRow>
+
+    </TableLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+        <Button
+            android:id="@+id/btnThem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Thêm"
+            android:backgroundTint="#E0E0E0"
+            android:textColor="@android:color/black"
+            android:layout_marginEnd="4dp"/>
+        <Button
+            android:id="@+id/btnXoaTrang"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Xóa trắng"
+            android:backgroundTint="#E0E0E0"
+            android:textColor="@android:color/black"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"/>
+        <Button
+            android:id="@+id/btnDong"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Đóng"
+            android:backgroundTint="#E0E0E0"
+            android:textColor="@android:color/black"
+            android:layout_marginStart="4dp"/>
+    </LinearLayout>
+
+</LinearLayout>

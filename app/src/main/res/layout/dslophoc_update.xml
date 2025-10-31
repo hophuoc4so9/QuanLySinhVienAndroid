@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    >
+
+    <TextView
+        android:id="@+id/title"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thêm lớp học"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#37474F"
+        android:gravity="center"
+        android:background="#FCE4EC"
+        android:padding="16dp" />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="1">
+        <TableRow android:layout_marginBottom="16dp">
+            <TextView
+                android:text="Mã lớp:"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp"/>
+            <EditText
+                android:minHeight="48dp"
+                android:textColor="@color/black"
+                android:id="@+id/etMaLop"
+                android:layout_height="wrap_content"
+                android:hint="Nhập mã lớp"
+                android:textSize="18sp"
+                android:inputType="textCapCharacters" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="16dp">
+            <TextView
+                android:text="Tên lớp:"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp"/>
+            <EditText
+                android:textColor="@color/black"
+
+                android:minHeight="48dp"
+                android:id="@+id/etTenLop"
+                android:layout_height="wrap_content"
+                android:hint="Nhập tên lớp"
+                android:textSize="18sp"
+                android:inputType="text" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="16dp">
+            <TextView
+
+                android:text="Sĩ số:"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@android:color/black"
+                android:paddingEnd="8dp"/>
+            <EditText
+                android:minHeight="48dp"
+                android:textColor="@color/black"
+
+                android:id="@+id/etSiSo"
+                android:layout_height="wrap_content"
+                android:hint="Nhập sĩ số"
+                android:textSize="18sp"
+                android:inputType="number" />
+        </TableRow>
+
+    </TableLayout>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btnThem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Thêm"
+            android:backgroundTint="#E0E0E0"
+            android:textColor="@android:color/black"
+            android:layout_marginEnd="4dp"/>
+
+        <Button
+            android:id="@+id/btnXoaTrang"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Xóa trắng"
+            android:backgroundTint="#E0E0E0"
+            android:textColor="@android:color/black"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"/>
+
+        <Button
+            android:id="@+id/btnDong"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Đóng"
+            android:backgroundTint="#E0E0E0"
+            android:textColor="@android:color/black"
+            android:layout_marginStart="4dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

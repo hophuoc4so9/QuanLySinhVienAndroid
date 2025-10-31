@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">StudentManageSystem</string>
+    <string name="username_label">Tài khoản:</string>
+    <string name="username_hint">Nhập tên đăng nhập</string>
+    <string name="password_label">Mật khẩu:</string>
+    <string name="password_hint">Nhập mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="close_button">Đóng</string>
+    <string name="title_activity_login">LoginActivity</string>
+</resources>
